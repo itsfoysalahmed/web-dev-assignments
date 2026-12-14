@@ -137,3 +137,7 @@ let llove = love("Amrin");
 console.log(llove);
 
 // next arrow function
+const firstNumber = Number(prompt("Enter first Number"));
+const secondNumber = Number(prompt("Enter first Number"));
+
+console.log(firstNumber + secondNumber);
