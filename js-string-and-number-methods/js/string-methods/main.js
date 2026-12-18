@@ -45,7 +45,7 @@ console.log(d.trimEnd());
 console.log(d.trimStart());
 console.log(d.length);
 
-console.log(d.toUpperCase());
+console.log(d.toUpperCase());9
 console.log(d.toLowerCase());
 
 console.log(d.includes("hello"));
