@@ -94,3 +94,34 @@ console.log(countries);
 const sports = ["Cricket", "Football", "Bedminton", "Tennis", "Hockey"];
 console.log(sports.splice(1, 2));
 console.log(sports);
+
+// join Method
+const tags = ["HTML", "CSS", "Javascript"];
+const text = tags.join("");
+console.log(text);
+
+// concat method
+
+const boys = ["sakib", "Tamim"];
+const girls = ["Amrin", "Keya Apu"];
+const allStudents = boys.concat(girls);
+console.log(allStudents);
+
+// isArray method
+const apiData = [10, 20, 30];
+const web = "gemini";
+console.log(Array.isArray(apiData));
+console.log(Array.isArray(web));
+
+// at Method
+const orders = ["order #101", "Order #102", "Order #103"];
+console.log(orders.at(-1));
+
+//toSpliced method
+const orginal = ["A", "B", "C"];
+console.log(orginal.toSpliced(1, 1));
+console.log(orginal);
+
+// flat method
+const nested = [1, 2, [3, 4], [5, 6]];
+console.log(nested.flat());
